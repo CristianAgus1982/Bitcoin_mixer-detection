@@ -1,7 +1,7 @@
 # Bitcoin Mixer Detection — Data Science Assignment
 
 **Candidate:** Cristian Agustín  
-**Date:** February 2025  
+**Date:** February 2026  
 **Contact:** cristian.agustin.garcia@gmail.com
 
 ---
